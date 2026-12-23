@@ -10,6 +10,9 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        // Pakai placeholder lokal untuk produk lama agar tidak bergantung pada CDN gambar luar.
+        Produk::where('gambar', 'like', 'http%')->update(['gambar' => null]);
+
         // Akun contoh (password semuanya: 123). GANTI sebelum dipakai sungguhan.
         // firstOrCreate: akun yang sudah ada TIDAK ditimpa saat db:seed dijalankan ulang.
         foreach ([

@@ -21,7 +21,19 @@ class Produk extends Model
     public function getGambarUrlAttribute(): ?string
     {
         if (! $this->gambar) {
-            return null;
+            $categoryImages = [
+                'Makanan' => 'makanan.jpg',
+                'Minuman' => 'minuman.jpg',
+                'Snack' => 'snack.jpg',
+                'Sembako' => 'sembako.jpg',
+                'Kebutuhan Rumah' => 'kebutuhan-rumah.jpg',
+                'Perawatan Pribadi' => 'perawatan-pribadi.jpg',
+                'Obat & Kesehatan' => 'obat-kesehatan.jpg',
+            ];
+
+            $filename = $categoryImages[$this->kategori] ?? null;
+
+            return $filename ? asset('images/categories/' . $filename) : null;
         }
 
         if (str_starts_with($this->gambar, 'images/')) {

@@ -11,13 +11,13 @@ class DatabaseSeeder extends Seeder
     public function run(): void
     {
         $categoryImages = [
-            'Makanan' => 'images/categories/makanan.svg',
-            'Minuman' => 'images/categories/minuman.svg',
-            'Snack' => 'images/categories/snack.svg',
-            'Sembako' => 'images/categories/sembako.svg',
-            'Kebutuhan Rumah' => 'images/categories/kebutuhan-rumah.svg',
-            'Perawatan Pribadi' => 'images/categories/perawatan-pribadi.svg',
-            'Obat & Kesehatan' => 'images/categories/obat-kesehatan.svg',
+            'Makanan' => 'images/categories/makanan.jpg',
+            'Minuman' => 'images/categories/minuman.jpg',
+            'Snack' => 'images/categories/snack.jpg',
+            'Sembako' => 'images/categories/sembako.jpg',
+            'Kebutuhan Rumah' => 'images/categories/kebutuhan-rumah.jpg',
+            'Perawatan Pribadi' => 'images/categories/perawatan-pribadi.jpg',
+            'Obat & Kesehatan' => 'images/categories/obat-kesehatan.jpg',
         ];
 
         foreach ($categoryImages as $kategori => $gambar) {

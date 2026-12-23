@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" rx="24" fill="#edf2ff"/><ellipse cx="320" cy="425" rx="170" ry="20" fill="#c1c8df"/>
+<rect x="165" y="98" width="310" height="278" rx="28" fill="#2861ae"/><rect x="190" y="126" width="260" height="220" rx="18" fill="#dcecff"/>
+<text x="320" y="220" text-anchor="middle" font-family="Georgia,serif" font-size="88" font-weight="900" fill="#245798">OREO</text>
+<text x="320" y="270" text-anchor="middle" font-family="Arial,sans-serif" font-size="28" font-weight="800" fill="#245798">VANILLA</text>
+<text x="320" y="326" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#245798">133g</text>
+</svg>

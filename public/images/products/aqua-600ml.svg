@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" rx="24" fill="#eaf7ff"/><ellipse cx="320" cy="430" rx="120" ry="18" fill="#c9e7f5"/>
+<path d="M276 70h88l15 55-8 258c-2 35-42 57-51 57s-49-22-51-57l-8-258z" fill="#effcff" stroke="#65bfe8" stroke-width="10"/>
+<rect x="286" y="36" width="68" height="48" rx="12" fill="#1677ad"/><path d="M270 186c32 24 68 24 100 0v78c-31 24-69 24-100 0z" fill="#1687c3"/>
+<text x="320" y="235" text-anchor="middle" font-family="Arial,sans-serif" font-size="56" font-weight="900" fill="#fff">AQUA</text>
+<text x="320" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#fff">600 ml</text>
+</svg>

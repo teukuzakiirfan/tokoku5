@@ -20,6 +20,25 @@ class Produk extends Model
 
     public function getGambarUrlAttribute(): ?string
     {
+        $productImages = [
+            'Aqua Air Mineral Botol 600ml' => 'aqua-600ml.svg',
+            'Indomie Goreng Spesial 85g' => 'indomie-goreng.svg',
+            'Indomie Kuah Ayam Bawang 75g' => 'indomie-kuah.svg',
+            'Teh Botol Sosro Kotak 250ml' => 'teh-botol.svg',
+            'Kopi Kapal Api Spesial Mix 10x24g' => 'kopi-kapal-api.svg',
+            'Ultra Milk Susu UHT Cokelat 250ml' => 'ultra-milk.svg',
+            'Chitato Sapi Panggang 68g' => 'chitato.svg',
+            'Oreo Vanila Sandwich Biscuit 133g' => 'oreo.svg',
+            'SilverQueen Cashew Milk Chocolate 58g' => 'silverqueen.svg',
+            'Beras Ramos Super 5kg' => 'beras.svg',
+            'Minyak Goreng Tropical Pouch 2L' => 'minyak-goreng.svg',
+            'Gulaku Gula Pasir Tebu 1kg' => 'gulaku.svg',
+        ];
+
+        if (isset($productImages[$this->nama_produk])) {
+            return asset('images/products/' . $productImages[$this->nama_produk]);
+        }
+
         if (! $this->gambar) {
             $categoryImages = [
                 'Makanan' => 'makanan.jpg',

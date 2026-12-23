@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" rx="24" fill="#e9f4ef"/><ellipse cx="320" cy="425" rx="190" ry="20" fill="#bdcdbf"/>
+<rect x="190" y="100" width="260" height="270" rx="22" fill="#b91c1c"/><rect x="214" y="124" width="212" height="222" rx="14" fill="#fff8df"/>
+<path d="M214 124h212v58H214z" fill="#222"/><text x="320" y="165" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="900" fill="#fff">KAPAL API</text>
+<path d="M245 212c30-34 120-34 150 0v62c-35 34-115 34-150 0z" fill="#b91c1c"/><text x="320" y="257" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="900" fill="#fff">SPECIAL MIX</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" rx="24" fill="#fff1b8"/><ellipse cx="320" cy="430" rx="130" ry="18" fill="#d9c56a"/>
+<path d="M278 50h84l18 52-10 286c-2 34-35 52-48 52s-46-18-48-52l-10-286z" fill="#9acb43" stroke="#2d7833" stroke-width="10"/>
+<rect x="288" y="20" width="64" height="48" rx="10" fill="#f6f0cf"/>
+<path d="M266 194c36-18 72-18 108 0v92c-36 20-72 20-108 0z" fill="#f9fbef"/>
+<text x="320" y="243" text-anchor="middle" font-family="Arial,sans-serif" font-size="48" font-weight="900" fill="#d42625">Sosro</text>
+<text x="320" y="278" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="800" fill="#2d7833">TEH BOTOL</text>
+</svg>

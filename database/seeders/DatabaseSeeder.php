@@ -10,6 +10,25 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
+        $productImages = [
+            'Aqua Air Mineral Botol 600ml' => 'images/products/aqua-600ml.svg',
+            'Indomie Goreng Spesial 85g' => 'images/products/indomie-goreng.svg',
+            'Indomie Kuah Ayam Bawang 75g' => 'images/products/indomie-kuah.svg',
+            'Teh Botol Sosro Kotak 250ml' => 'images/products/teh-botol.svg',
+            'Kopi Kapal Api Spesial Mix 10x24g' => 'images/products/kopi-kapal-api.svg',
+            'Ultra Milk Susu UHT Cokelat 250ml' => 'images/products/ultra-milk.svg',
+            'Chitato Sapi Panggang 68g' => 'images/products/chitato.svg',
+            'Oreo Vanila Sandwich Biscuit 133g' => 'images/products/oreo.svg',
+            'SilverQueen Cashew Milk Chocolate 58g' => 'images/products/silverqueen.svg',
+            'Beras Ramos Super 5kg' => 'images/products/beras.svg',
+            'Minyak Goreng Tropical Pouch 2L' => 'images/products/minyak-goreng.svg',
+            'Gulaku Gula Pasir Tebu 1kg' => 'images/products/gulaku.svg',
+        ];
+
+        foreach ($productImages as $nama => $gambar) {
+            Produk::where('nama_produk', $nama)->update(['gambar' => $gambar]);
+        }
+
         $categoryImages = [
             'Makanan' => 'images/categories/makanan.jpg',
             'Minuman' => 'images/categories/minuman.jpg',

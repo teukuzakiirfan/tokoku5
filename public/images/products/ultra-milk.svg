@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+<rect width="640" height="480" rx="24" fill="#edf6ff"/><ellipse cx="320" cy="425" rx="150" ry="20" fill="#bcd4eb"/>
+<path d="M235 120h170l34 78v180H201V198z" fill="#4e87bd"/><path d="M235 120l88-48 82 48z" fill="#6da5d1"/>
+<rect x="220" y="210" width="200" height="142" rx="18" fill="#fff"/><text x="320" y="256" text-anchor="middle" font-family="Arial,sans-serif" font-size="58" font-weight="900" fill="#2f73a5">Ultra</text>
+<text x="320" y="300" text-anchor="middle" font-family="Arial,sans-serif" font-size="26" font-weight="900" fill="#a66533">MILK CHOCOLATE</text>
+</svg>

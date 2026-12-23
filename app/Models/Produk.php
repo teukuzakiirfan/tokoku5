@@ -24,6 +24,10 @@ class Produk extends Model
             return null;
         }
 
+        if (str_starts_with($this->gambar, 'images/')) {
+            return asset($this->gambar);
+        }
+
         return $this->gambarLokal() ? asset('storage/' . $this->gambar) : $this->gambar;
     }
 }

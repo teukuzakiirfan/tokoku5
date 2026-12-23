@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" rx="24" fill="#f0fdf4"/>
+  <ellipse cx="320" cy="410" rx="190" ry="26" fill="#bbf7d0"/>
+  <path d="M184 146h272l-28 230H212z" fill="#22c55e"/>
+  <path d="M184 146l136-78 136 78z" fill="#4ade80"/>
+  <rect x="272" y="184" width="96" height="82" rx="12" fill="#fefce8"/>
+  <path d="M295 224c16-20 34-20 50 0-16 20-34 20-50 0z" fill="#16a34a"/>
+  <path d="M320 238v48" stroke="#16a34a" stroke-width="10" stroke-linecap="round"/>
+  <text x="320" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#166534">Sembako</text>
+</svg>

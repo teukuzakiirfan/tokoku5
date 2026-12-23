@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" rx="24" fill="#eff6ff"/>
+  <ellipse cx="320" cy="410" rx="190" ry="24" fill="#bfdbfe"/>
+  <path d="M208 148h224l-20 234H228z" fill="#60a5fa"/>
+  <path d="M228 148l36-52h112l36 52z" fill="#93c5fd"/>
+  <rect x="278" y="210" width="84" height="86" rx="42" fill="#eff6ff"/>
+  <path d="M320 238c-24 20-24 42 0 58 24-16 24-38 0-58z" fill="#2563eb"/>
+  <text x="320" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#1e40af">Kebutuhan Rumah</text>
+</svg>

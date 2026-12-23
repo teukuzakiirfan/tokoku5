@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="480" viewBox="0 0 640 480">
+  <rect width="640" height="480" rx="24" fill="#fef2f2"/>
+  <ellipse cx="320" cy="410" rx="190" ry="24" fill="#fecaca"/>
+  <rect x="190" y="126" width="260" height="248" rx="34" fill="#ef4444"/>
+  <rect x="246" y="82" width="148" height="82" rx="24" fill="#f87171"/>
+  <path d="M320 180v140M250 250h140" stroke="#fff" stroke-width="34" stroke-linecap="round"/>
+  <text x="320" y="430" text-anchor="middle" font-family="Arial,sans-serif" font-size="32" font-weight="700" fill="#991b1b">Obat &amp; Kesehatan</text>
+</svg>

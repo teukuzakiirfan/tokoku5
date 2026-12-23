@@ -10,8 +10,24 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        // Pakai placeholder lokal untuk produk lama agar tidak bergantung pada CDN gambar luar.
-        Produk::where('gambar', 'like', 'http%')->update(['gambar' => null]);
+        $categoryImages = [
+            'Makanan' => 'images/categories/makanan.svg',
+            'Minuman' => 'images/categories/minuman.svg',
+            'Snack' => 'images/categories/snack.svg',
+            'Sembako' => 'images/categories/sembako.svg',
+            'Kebutuhan Rumah' => 'images/categories/kebutuhan-rumah.svg',
+            'Perawatan Pribadi' => 'images/categories/perawatan-pribadi.svg',
+            'Obat & Kesehatan' => 'images/categories/obat-kesehatan.svg',
+        ];
+
+        foreach ($categoryImages as $kategori => $gambar) {
+            Produk::where('kategori', $kategori)
+                ->where(function ($query) {
+                    $query->whereNull('gambar')
+                        ->orWhere('gambar', 'like', 'http%');
+                })
+                ->update(['gambar' => $gambar]);
+        }
 
         // Akun contoh (password semuanya: 123). GANTI sebelum dipakai sungguhan.
         // firstOrCreate: akun yang sudah ada TIDAK ditimpa saat db:seed dijalankan ulang.
@@ -58,7 +74,8 @@ class DatabaseSeeder extends Seeder
         ] as [$nama, $kategori, $harga, $stok, $barcode, $satuan, $deskripsi, $gambar]) {
             Produk::create([
                 'nama_produk' => $nama, 'kategori' => $kategori, 'harga' => $harga, 'stok' => $stok,
-                'barcode' => $barcode, 'satuan' => $satuan, 'deskripsi' => $deskripsi, 'gambar' => $gambar,
+                'barcode' => $barcode, 'satuan' => $satuan, 'deskripsi' => $deskripsi,
+                'gambar' => $categoryImages[$kategori] ?? null,
             ]);
         }
     }

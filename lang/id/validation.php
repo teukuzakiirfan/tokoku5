@@ -1,0 +1,67 @@
+<?php
+
+// Terjemahan pesan validasi (Bahasa Indonesia). Kunci yang tidak ada di sini
+// otomatis memakai bahasa Inggris bawaan Laravel (fallback_locale = en).
+return [
+    'accepted' => ':attribute harus diterima.',
+    'array' => ':attribute harus berupa array.',
+    'alpha_dash' => ':attribute hanya boleh berisi huruf, angka, strip, dan garis bawah.',
+    'between' => [
+        'numeric' => ':attribute harus di antara :min dan :max.',
+        'string' => ':attribute harus di antara :min dan :max karakter.',
+    ],
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'file' => ':attribute harus berupa berkas.',
+    'image' => ':attribute harus berupa gambar.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'integer' => ':attribute harus berupa bilangan bulat.',
+    'max' => [
+        'numeric' => ':attribute tidak boleh lebih dari :max.',
+        'file' => 'Ukuran :attribute tidak boleh lebih dari :max kilobyte.',
+        'string' => ':attribute tidak boleh lebih dari :max karakter.',
+        'array' => ':attribute tidak boleh memiliki lebih dari :max item.',
+    ],
+    'mimes' => ':attribute harus berupa berkas bertipe: :values.',
+    'mimetypes' => ':attribute harus berupa berkas bertipe: :values.',
+    'min' => [
+        'numeric' => ':attribute minimal :min.',
+        'file' => 'Ukuran :attribute minimal :min kilobyte.',
+        'string' => ':attribute minimal :min karakter.',
+        'array' => ':attribute minimal memiliki :min item.',
+    ],
+    'numeric' => ':attribute harus berupa angka.',
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'unique' => ':attribute sudah dipakai.',
+    'url' => ':attribute harus berupa URL yang valid.',
+    'uploaded' => ':attribute gagal diunggah.',
+
+    'custom' => [],
+
+    'attributes' => [
+        'name' => 'Nama',
+        'username' => 'Username',
+        'password' => 'Kata sandi',
+        'role' => 'Peran',
+        'status' => 'Status',
+        'telepon' => 'Telepon',
+        'email' => 'Email',
+        'nama_produk' => 'Nama produk',
+        'kategori' => 'Kategori',
+        'harga' => 'Harga',
+        'stok' => 'Stok',
+        'barcode' => 'Barcode',
+        'satuan' => 'Satuan',
+        'deskripsi' => 'Deskripsi',
+        'foto' => 'Foto produk',
+        'gambar' => 'Foto produk',
+        'gambar_url' => 'URL gambar',
+        'jumlah' => 'Jumlah',
+        'items' => 'Keranjang',
+        'metode' => 'Metode pembayaran',
+        'bayar' => 'Uang dibayarkan',
+        'catatan' => 'Catatan',
+    ],
+];

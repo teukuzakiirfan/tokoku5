@@ -22,10 +22,6 @@ class DatabaseSeeder extends Seeder
 
         foreach ($categoryImages as $kategori => $gambar) {
             Produk::where('kategori', $kategori)
-                ->where(function ($query) {
-                    $query->whereNull('gambar')
-                        ->orWhere('gambar', 'like', 'http%');
-                })
                 ->update(['gambar' => $gambar]);
         }
 
